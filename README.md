@@ -87,4 +87,6 @@ Windows: `gradlew.bat :app:assembleDebug`. Результат: `app/build/output
 
 В папке [web](web/README.md) находится PWA с теми же восемью калькуляторами, тремя интерфейсами и RU/KK. Работает без базы данных; после первой загрузки доступна офлайн. [Проверки](web/QA.md).
 
+## License scope
 
+The [MIT License](LICENSE) applies to the original Esep source code only. Images, 3D artwork, screenshots and branding are excluded. Third-party components, including Lucide icons, retain their own licenses. See [Lucide notices](web/assets/Lucide-LICENSE.txt).
