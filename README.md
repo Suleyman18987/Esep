@@ -1,4 +1,34 @@
-# Есеп
+# Есеп · Esep
+
+**[Веб-нұсқа · Open in browser](https://esep-calculator.vercel.app/) · [Android APK](https://github.com/Suleyman18987/Esep/releases/latest/download/Esep.apk) · [Web setup](web/README.md) · [Test report](web/QA.md)**
+
+Есеп — қазақ және орыс тілдерінде жұмыс істейтін сегіз қаржы калькуляторы. Әр есептің формуласын қарап, бастапқы мәндерді өзгертіп, нәтижелерді салыстыруға болады. Тіркелу қажет емес.
+
+## English
+
+Esep is a bilingual set of eight financial calculators for Android and the web. Users can switch between Kazakh and Russian, inspect the formulas and try a worked example without creating an account. The web app works offline after the first visit. Amounts stay in the current tab.
+
+**Try the interest calculator.** Open **Пайыздар** and choose **Мысал**. Compare a ₸100,000 deposit at 10% per year over two years. After switching modes, tap **Мысал** again.
+
+| Mode | Interest earned | Final balance |
+| --- | ---: | ---: |
+| Жай · Simple | ₸20,000.00 | ₸120,000.00 |
+| Күрделі · Compounded monthly | ₸22,039.10 | ₸122,039.10 |
+
+The extra ₸2,039.10 comes from earning interest on earlier interest payments. These examples illustrate the formulas and do not represent a bank offer.
+
+### Testing and contributions
+
+Run the web calculation tests from the repository root with Node.js 18 or later.
+
+```sh
+cd web
+node --test tests/engine.test.js
+```
+
+For a calculation issue, include the platform, language, calculator, sample inputs, expected result and actual result. Use fictional amounts. For a translation issue, include the current wording and a suggested correction. When changing a formula, add a regression test and check the same example on Android and the web.
+
+## Русский
 
 Финансовые калькуляторы для Android на русском и казахском языках. Работают офлайн, без регистрации.
 
